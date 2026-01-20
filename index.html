@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Me | Donate</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: #3b82f6;
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+        }
+        .progress-bg {
+            background: #e2e8f0;
+        }
+        .progress-fill {
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+            transition: width 1.5s ease-out;
+        }
+        .tab-active {
+            background: #3b82f6;
+            color: white;
+        }
+        .tab-inactive {
+            background: white;
+            color: #64748b;
+            border: 1px solid #e2e8f0;
+        }
+        .tab-inactive:hover {
+            border-color: #3b82f6;
+            color: #3b82f6;
+        }
+        .star-card {
+            background: linear-gradient(135deg, #fafafa 0%, #f1f5f9 100%);
+            border: 1px solid #e2e8f0;
+        }
+        .star-card:hover {
+            border-color: #3b82f6;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+        }
+        .crypto-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+        }
+        .crypto-card:hover {
+            border-color: #3b82f6;
+        }
+        @keyframes count-up {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-in {
+            animation: count-up 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mx-auto px-6 py-16 max-w-xl">
+        
+        <!-- Header -->
+        <div class="text-center mb-16">
+            <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-blue-500 flex items-center justify-center">
+                <i class="fa-solid fa-heart text-white text-2xl"></i>
+            </div>
+            <h1 class="text-2xl font-semibold text-gray-900 mb-2">Support Me</h1>
+            <p class="text-gray-500 text-sm">Your support helps me create better content</p>
+        </div>
+
+        <!-- Goal Section -->
+        <div class="card rounded-2xl p-8 mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-bullseye text-blue-500"></i>
+                    <span class="text-gray-900 font-medium" id="goal-name">New Microphone</span>
+                </div>
+                <span class="text-gray-400 text-sm" id="percent-text">0%</span>
+            </div>
+            
+            <!-- Progress Bar -->
+            <div class="progress-bg rounded-full h-2 mb-6 overflow-hidden">
+                <div class="progress-fill h-full rounded-full" id="progress-bar" style="width: 0%"></div>
+            </div>
+            
+            <div class="flex justify-between items-end">
+                <div class="animate-in">
+                    <span class="text-3xl font-semibold text-gray-900" id="current-amount">0</span>
+                    <span class="text-gray-400 ml-1">€</span>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    of <span id="goal-amount">500</span> €
+                </div>
+            </div>
+        </div>
+
+        <!-- Payment Tabs -->
+        <div class="flex gap-3 mb-8">
+            <button onclick="showTab('stars')" id="tab-stars" 
+                class="tab-active flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-star text-sm"></i>
+                <span>Telegram Stars</span>
+            </button>
+            <button onclick="showTab('crypto')" id="tab-crypto"
+                class="tab-inactive flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-wallet text-sm"></i>
+                <span>Crypto</span>
+            </button>
+        </div>
+
+        <!-- =============================================== -->
+        <!-- TELEGRAM STARS -->
+        <!-- =============================================== -->
+        <div id="stars-section" class="section">
+            <div class="grid grid-cols-3 gap-4">
+                
+                <!-- 250 Stars -->
+                <a href="https://t.me/$-u80xs4beFOEBQAAkxXxS65ScQQ" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-amber-400 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">250</div>
+                </a>
+
+                <!-- 500 Stars -->
+                <a href="https://t.me/$k_3QLs4beFOFBQAANYEydo6bRBw" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-amber-400 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">500</div>
+                </a>
+
+                <!-- 1000 Stars -->
+                <a href="https://t.me/$sFcrDc4beFOGBQAAP9muWK-T774" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-amber-500 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">1K</div>
+                </a>
+
+                <!-- 2500 Stars -->
+                <a href="https://t.me/$OuG3YM4beFOHBQAA1hQbjGWu1VQ" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-amber-500 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">2.5K</div>
+                </a>
+
+                <!-- 5000 Stars -->
+                <a href="https://t.me/$tNp7cc4beFOIBQAAf6E6KM8-WAc" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-orange-500 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">5K</div>
+                </a>
+
+                <!-- 10000 Stars -->
+                <a href="https://t.me/$6Mb0C84beFOJBQAArSo21f8cL7I" 
+                   class="star-card rounded-xl p-5 text-center transition-all block">
+                    <i class="fa-solid fa-star text-orange-500 text-lg mb-3"></i>
+                    <div class="text-lg font-semibold text-gray-900">10K</div>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- =============================================== -->
+        <!-- CRYPTO -->
+        <!-- =============================================== -->
+        <div id="crypto-section" class="section hidden">
+            <div class="space-y-4">
+
+                <!-- Bitcoin -->
+                <div onclick="copyAddress(this)" class="crypto-card rounded-xl p-5 cursor-pointer transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-brands fa-bitcoin text-orange-500 text-xl"></i>
+                            <span class="font-medium text-gray-900">Bitcoin</span>
+                        </div>
+                        <span class="text-gray-400 text-xs">BTC</span>
+                    </div>
+                    <code class="text-gray-500 text-xs break-all">bc1qufeh2wcarrxqqk5r7nlru25dfjenhfuv9ld5zg</code>
+                </div>
+
+                <!-- Toncoin -->
+                <div onclick="copyAddress(this)" class="crypto-card rounded-xl p-5 cursor-pointer transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-gem text-blue-500 text-xl"></i>
+                            <span class="font-medium text-gray-900">Toncoin</span>
+                        </div>
+                        <span class="text-gray-400 text-xs">TON</span>
+                    </div>
+                    <code class="text-gray-500 text-xs break-all">UQCfWYj90QwVaf689WQJsUYTmnKaVTM7jhbOx2rnkvaU9UoE</code>
+                </div>
+
+                <!-- Notcoin -->
+                <div onclick="copyAddress(this)" class="crypto-card rounded-xl p-5 cursor-pointer transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-coins text-gray-700 text-xl"></i>
+                            <span class="font-medium text-gray-900">Notcoin</span>
+                        </div>
+                        <span class="text-gray-400 text-xs">NOT</span>
+                    </div>
+                    <code class="text-gray-500 text-xs break-all">UQCfWYj90QwVaf689WQJsUYTmnKaVTM7jhbOx2rnkvaU9UoE</code>
+                </div>
+
+                <!-- USDT -->
+                <div onclick="copyAddress(this)" class="crypto-card rounded-xl p-5 cursor-pointer transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-dollar-sign text-green-500 text-xl"></i>
+                            <span class="font-medium text-gray-900">USDT</span>
+                        </div>
+                        <span class="text-gray-400 text-xs">TRC-20</span>
+                    </div>
+                    <code class="text-gray-500 text-xs break-all">TDjixXoMCQ3MZPE4id34tRojkiEieWfogz</code>
+                </div>
+
+                <!-- Ethereum -->
+                <div onclick="copyAddress(this)" class="crypto-card rounded-xl p-5 cursor-pointer transition-all">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-brands fa-ethereum text-indigo-500 text-xl"></i>
+                            <span class="font-medium text-gray-900">Ethereum</span>
+                        </div>
+                        <span class="text-gray-400 text-xs">ETH</span>
+                    </div>
+                    <code class="text-gray-500 text-xs break-all">0x11C4fDEa62AeA869bCECB19d4A5B3dF083F4a8e9</code>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-16 text-gray-400 text-sm">
+            <p>Thank you for your support</p>
+        </div>
+
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-gray-900 text-white px-6 py-3 rounded-xl shadow-lg opacity-0 transition-opacity duration-300 text-sm flex items-center gap-2">
+        <i class="fa-solid fa-check"></i>
+        <span>Copied to clipboard</span>
+    </div>
+
+    <script>
+        // ===============================================
+        // SETTINGS
+        // ===============================================
+        const CONFIG = {
+            currentAmount: 678,           // Current amount (EUR)
+            goalAmount: 2000,              // Goal (EUR)
+            goalName: "New phone iPhone 17 not pro max"    // Goal name
+        };
+        // ===============================================
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('goal-name').textContent = CONFIG.goalName;
+            document.getElementById('goal-amount').textContent = CONFIG.goalAmount.toLocaleString('de-DE');
+            
+            animateCounter(CONFIG.currentAmount);
+            
+            setTimeout(() => {
+                const percent = Math.min((CONFIG.currentAmount / CONFIG.goalAmount) * 100, 100);
+                document.getElementById('progress-bar').style.width = percent + '%';
+                document.getElementById('percent-text').textContent = Math.round(percent) + '%';
+            }, 300);
+        });
+
+        function animateCounter(target) {
+            const element = document.getElementById('current-amount');
+            const duration = 1500;
+            const startTime = performance.now();
+            
+            function update(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const easeOut = 1 - Math.pow(1 - progress, 3);
+                const current = Math.floor(target * easeOut);
+                
+                element.textContent = current.toLocaleString('de-DE');
+                
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                }
+            }
+            
+            requestAnimationFrame(update);
+        }
+
+        function showTab(tab) {
+            document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
+            
+            document.getElementById('tab-stars').className = tab === 'stars' 
+                ? 'tab-active flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2'
+                : 'tab-inactive flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2';
+            
+            document.getElementById('tab-crypto').className = tab === 'crypto'
+                ? 'tab-active flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2'
+                : 'tab-inactive flex-1 py-3 rounded-xl font-medium transition-all flex items-center justify-center gap-2';
+            
+            document.getElementById(tab + '-section').classList.remove('hidden');
+        }
+
+        function copyAddress(element) {
+            const address = element.querySelector('code').textContent;
+            navigator.clipboard.writeText(address).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.remove('opacity-0');
+                toast.classList.add('opacity-100');
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100');
+                    toast.classList.add('opacity-0');
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+</html>
